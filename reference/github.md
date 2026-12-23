@@ -94,7 +94,7 @@ Options:
 ```text
 Usage: bangs github create or update file [--allow-symlink-write] --branch <value> --content <value> --message <value> --owner <value> --path <value> --repo <value> [--sha <value>]
 Access: [destructive]
-Create or update a single file in a GitHub repository. 
+Create or update a single file in a GitHub repository.
 If updating, you should provide the SHA of the file you want to update. Use this tool to create or update a file in a GitHub repository remotely; do not use it for local file operations.
 
 To obtain the current blob SHA before updating, call the get_file_contents tool with the same owner, repo, and path, and set its ref parameter to this tool's branch value. The first text result reports the blob SHA for the requested path.
@@ -618,8 +618,8 @@ Access: [read]
 Get information on a specific pull request in GitHub repository.
 Options:
   --after  string — Cursor for pagination, used only by the get_review_comments method. Pass the endCursor from the previous page's PageInfo to fetch the next page.
-  --method  string; required; one of: "get", "get_diff", "get_status", "get_files", "get_commits", "get_review_comments", "get_reviews", "get_comments", "get_check_runs" — Action to specify what pull request data needs to be retrieved from GitHub. 
-Possible options: 
+  --method  string; required; one of: "get", "get_diff", "get_status", "get_files", "get_commits", "get_review_comments", "get_reviews", "get_comments", "get_check_runs" — Action to specify what pull request data needs to be retrieved from GitHub.
+Possible options:
  1. get - Get details of a specific pull request.
  2. get_diff - Get the diff of a pull request.
  3. get_status - Get combined commit status of a head commit in a pull request.

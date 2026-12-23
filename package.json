@@ -1,0 +1,19 @@
+{
+  "name": "bangstick-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "npm run generate && astro dev",
+    "build": "npm run generate && npm run check && astro build && node scripts/verify-dist.mjs",
+    "preview": "astro preview",
+    "lookup": "node scripts/lookup.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "@astrojs/starlight": "0.43.4",
+    "@astrojs/markdown-remark": "^7.3.0"
+  },
+  "engines": {"node": ">=24.14.0"}
+}

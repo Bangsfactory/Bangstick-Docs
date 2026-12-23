@@ -1,0 +1,10 @@
+export const repo = 'https://github.com/Bangsfactory/Bangstick-Docs';
+export const site = process.env.DOCS_SITE || 'https://bangsfactory.github.io';
+export const base = (process.env.DOCS_BASE ?? '/Bangstick-Docs').replace(/\/+$/, '');
+export const live = site + base;
+export const langPath = (ko, p = '') => base + '/' + (ko ? 'ko/' : '') + (p ? p + '/' : '');
+export const raw = 'https://raw.githubusercontent.com/Bangsfactory/Bangstick-Docs/main/';
+export const q = s => JSON.stringify(s);
+export const key = cmd => cmd.replace(/^bangs /,'').replaceAll(' ', '/').replaceAll('_','-');
+export const code = str => '`' + String(str).replaceAll('`', "'") + '`';
+export const fence = (s, type = 'bash') => '\n\n```' + type + '\n' + s.trim() + '\n```\n\n';
